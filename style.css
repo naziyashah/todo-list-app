@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.todo-container {
+    width: 100%;
+    max-width: 550px;
+
+    background: #ffffff;
+    padding: 30px;
+
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+
+    padding: 12px 14px;
+    font-size: 16px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #555;
+}
+
+.input-section button {
+    flex-shrink: 0;
+
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+
+    background: #333;
+    color: white;
+
+    cursor: pointer;
+}
+
+.input-section button:hover {
+    background: #555;
+}
+
+.task-container {
+    margin-top: 25px;
+}
+
+.task-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.task-container li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 12px;
+    margin-bottom: 10px;
+
+    background: #f7f7f7;
+    border-radius: 6px;
+
+    word-break: break-word;
+}
+
+.task-container li {
+    flex-wrap: wrap;
+}
+
+.dlbtn,
+.editbtn {
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+
+    color: white;
+    cursor: pointer;
+
+    flex-shrink: 0;
+}
+
+.dlbtn {
+    background: #d9534f;
+}
+
+.dlbtn:hover {
+    background: #c9302c;
+}
+
+.editbtn {
+    background: #555;
+}
+
+.editbtn:hover {
+    background: #333;
+}
+
+
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .todo-container {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
+
+
+
+@media (max-width: 450px) {
+
+    body {
+        padding: 10px;
+        align-items: flex-start;
+    }
+
+    .todo-container {
+        margin-top: 20px;
+        padding: 18px;
+        border-radius: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    .input-section input,
+    .input-section button {
+        width: 100%;
+    }
+
+    .task-container li {
+        align-items: flex-start;
+    }
+
+    .dlbtn,
+    .editbtn {
+        padding: 7px 10px;
+    }
+}
